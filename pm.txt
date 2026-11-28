@@ -1,0 +1,12 @@
+select keywords
+add to a plan
+-> forecast
+
+shortlist keywords for campaign
+
+keyword match types
+
+broad
+phrase
+exact
+negative

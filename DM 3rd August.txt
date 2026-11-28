@@ -1,0 +1,180 @@
+DM 3rd August
+
+Srijana
+Shrishti
+Aman
+Harshit
+Hemant
+Aishwarya
+
+DM -- 
+
+
+=========================
+DM 
+
+Marketing - promotion
+
+Digital Marketing - 
+	  a. cost effective 
+	  b. data availability
+
+1. why, what , how
+
+DM - doing marketing on digital Platforms
+
+-social media
+
+-search engine
+
+-email marketing
+
+-whatsapp marketing
+
+-advertisements
+
+=======================================
+
+1. website -  to rank on top - SEO - search engine optimization
+
+2. location - maps - local seo
+
+3. social media marketing - social media
+
+4. quick result - ads - paid marketing - meta ads -  (fb, insta, whtsapp, threads)
+                                       - google ads - youtube, gmail, google maps, google search, playstore, websites
+                                       
+retargeting & remarketing
+
+email marketing
+
+whtsapp marketing
+                             
+Affiliate marketing
+
+
+========================
+
+Website
+
+SEO - Search engine optimization
+
+search engine - SE is an algorithm/platform that gives us results according to our search
+
+how search engine works - 
+
+A-dm     B      C
+
+A-dm     B      C   
+
+keywords
+1. short tail keyword - 3 or less then 3 words
+2. long tail keyword - more then 3 words
+
+
+==========================================
+
+website - presentation of our business
+        - it is a collection of webpages
+
+
+keyword -  webpage
+
+========================================
+Rich Snippet
+
+1. 
+title : max length - 50 - 60 characters + keyword
+description : max length - 150-160 character + keyword
+
+=========================================
+keyword - handmade shoes in dehradun
+
+
+title : Best Handmade shoes in Dehradun
+Des : If you want best handmade shoes in dehradun with superior craftsmanship and affordable prices come and visit NB shoes
+
+Srijana - what is paper origami  100 – 1K
+Shrishti - easy drawing trick - 100 – 1K
+Aman - pauri garhwal tourist places - 100 - 1K
+Hemant - local games in india - 100 - 1k
+Aishwarya - organic serum vitamin c - 100 - 1K
+Anshika - learn to sing - 100 - 1K
+
+
+write a title and description for my keyword that is "what is AI" according to SEO guidelines title should be under 50-60 character including my keyword description should be under 150-160 character including my keyword also give me atleast 5 versions of it
+
+
+write a blog of minimum 800 words on the keyword "what is ai" make sure to use proper heading structure according to SEO guidelines make sure the keyword is repeated in the content according to SEO guidelines not more the 2-3% of the total words in the content
+
+
+google keyword planner
+
+
+
+air64550
+
+https://www.countingcharacters.com/
+
+AI - generative AI
+
+Chatgpt 
+gemini
+perplexity
+deepseek
+
+
+
+what is AI? Everything You Need to Know Today
+
+Discover what is AI with simple explanations, practical examples, major types, applications, and why artificial intelligence matters today.
+
+
+write a title and description for my keyword that is "what is AI" according to SEO guidelines
+
+title should be under 50-60 character including my keyword 
+
+description should be under 150-160 character including my keyword also give me atleast 5 versions of it
+
+word
+
+online word - google docs
+
+write a blog of minimum 800 words on the keyword "what is ai" 
+
+make sure to use proper heading structure according to SEO guidelines 
+
+make sure the keyword is repeated in the content according to SEO guidelines not more the 2-3% of the total words in the content
+
+
+low competetion with moderate traffic
+
+
+
+onpage SEO
+   - keyword research
+   - content creation
+   - plagiarism check, remove
+
+wordpress installation
+
+posts - 
+pages - 
+
+blog editor - wordpress block editor
+
+1. classic editor - to write/edit/manage blogs
+2. yoast SEO - to manage SEO tasks
+
+
+slug - name of the live page 
+       must include your keyword
+       
+SEO requirement
+
+minimum 1 image is required
+
+image credit - 
+alt text - alternative text - image name (keyword)
+
+
