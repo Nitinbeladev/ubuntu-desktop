@@ -1,0 +1,238 @@
+https://github.com/emmabostian/developer-portfolios
+
+form - 
+
+axios
+react-hook-form
+motion
+react-redux -- react redux toolkit
+day js
+
+controlled elements - handle through states
+uncontrolled elements - doesnt handle with state
+
+https://nitinbela.com
+https://www.nitinbela.com
+
+https://brillicaservices.com
+https://www.brillicaservices.com
+
+redirection checker
+
+broken links
+dead link checker
+
+42k links 
+in 1.4k website
+
+conversion - cpa
+
+impression - cpm - cost per 1000 impression
+
+200
+
+collaboration - 
+
+git clone
+
+latest changes : 
+
+git pull/fetch
+
+fetch - get changes but does not merge
+pull - get changes and merge
+
+self branch creation - git checkout -b <branch name>
+
+
+do your own changes in your local computer and push the changes in your created branch 
+
+(do not push changes directly to the main branch)
+
+
+=====================
+
+GiT task Yaml
+
+Shristi -- make a repo - 
+           make a YAML file for creating AWS resources - ec2, sg, s3 
+           
+-- collaborate with harsh 
+   harsh will update the YAML to create a lamda function for updating logs when something is updated on s3
+   
+
+-- then we will execute the yaml file together
+           
+harshnaudiyal3@gmail.com
+
+
+
+
+google search console - used to track website performance
+
+1. clicks - 
+2. impressions - 
+3. CTR - click through rate - ratio of total impression and total clicks
+4. Average postition
+
+
+404 error - not found
+
+redirection - 301 
+
+indexing - it is a process to let google know about our posted content to check and rank it
+
+indexing is technically an automatic process but if it takes too much time then you can manually index
+
+
+no index - 
+canical - 
+robot - 
+
+<head>
+
+
+<meta name="google-site-verification" content="fZr6pHpBPz0-SSnm6UvB1MwrNKaRmgegXNxTpcUQSbI" />
+</head>
+
+copy code from google search console
+open file manager in infinity free
+htdocs --> wp-content -->themes --> astra --> header.php --> click edit --> paste code before </head> --> save and close --> go to google search console --> click on verify
+
+
+1st time
+git init --> git initialization
+git add .  --> prepare files to add to the repository
+git status  --> optional command to check whats added or updated
+git commit -m "first commit" --> finalizing the changes to push into repository
+git branch -M main  --> your branch
+git remote add origin https://github.com/Nitinbeladev/930form.git
+git push -u origin main
+
+
+git config --global user.email "your_email@example.com"
+git config --global user.name "Your Name"
+
+
+
+for changes in the code base
+
+git add . 
+git status  --> optional command to check whats added or updated
+git commit -m "message" --> finalizing the changes to push into repository
+git push -u origin main
+
+
+image quality
+
+image compressor
+image resizer
+
+
+
+
+audience creation - 
+
+google tag manager - 
+
+
+digital marketing strategy for a business, company
+
+pvc pipes, chandigarh, wholesale 
+
+competitor research
+
+website audit
+
+pre-study
+
+
+
+
+data types
+number - +,-,/,*,%
+string - characters "", methods
+
+
+1. grade system 
+
+a. under 33 - fail
+b. 33 to 60 - B
+c. 60 to 90 - A
+d. above 90  - A +
+
+2. largest of three numbers
+
+a
+b
+c
+
+
+
+SEO = Search Engine Optimization
+      optimize our website according to search engine guidelines
+      
+      
+what is a search Engine - an algorithm that gives result when we search anything
+
+search engines
+google
+bing
+yandex
+yahoo
+baidu
+
+browsers - browsers are the softwares/app that runs a search engine
+chrome
+edge
+safari
+firefox
+brave
+duck duck go
+
+
+// how does search engine works
+
+
+keywords -> anything you type to search on a search engine is a keyword
+
+1. short tailed keyword - 3 or less then 3 words
+2. long tailed keyword - more then 3 
+
+
+keywords are the ways to tell search engine about our website
+
+============================
+Rich Snippet
+
+Title: 50 - 60 characters max + keyword
+Description: 150 - 160 characters max + keyword
+
+============================
+keyword - Jewellery for women
+
+t : Best Jewellery for women in Dehradun
+D : Get the best quality Jewellery for women in Dehradun at affordable prices. Earings, bangles, necklaces, mangteeka and more, contact us now
+
+AI - generative AI - we give prompt and it generate answer and provide us back
+
+ChatGPT - 2022
+Gemini
+Perplexity
+Claude
+deepseek
+
+
+context
+
+
+
+
+
+
+
+
+
+
+
+

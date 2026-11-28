@@ -1,0 +1,143 @@
+git and git hub
+
+git log
+
+git log --oneline
+
+atomic commit
+one unit of work done then commit
+
+git commit messages
+
+present tense and comparative
+
+default code editor - vim
+ 
+ change it to vscode
+ 
+
+git config --global core.editor "code --wait"
+
+gitignore
+
+.gitkeep - no content
+
+if there is an empty folder then make a .gitkeep file and that empty folder will be ignored
+
+===============================
+head in git - current branch
+
+git branch
+
+Branches in git
+
+git branch fix
+
+git branch bug
+
+git switch bug-fix // switch to branch and make branch if not available
+
+git checkout orange-mode // only switch branch if the branch exists
+
+
+git graph
+
+
+git checkout master
+
+git merge bug fix // fast forward merge
+
+when something is added to the bug-fix branch easy to merge with master if master branch does not have any work
+
+
+but if both are being worked on simultaneously
+
+
+git merge --abort
+
+to cancel the merge if conflict to fix the conflict 1st and then merge
+
+
+rename branch
+
+git branch -m <old branch name> <new-branch-name>
+
+delete branch
+
+git branch -d <branch-name>
+
+=========================
+
+git diff - informatory cammand
+that shows difference between two commits
+
+git diff --staged
+--- a/file.txt // denoted by ---
++++b/file.txt // denoted by +++
+
+or if you want to use it with branch
+
+git diff <branch-name-one> <branch-name-two>
+
+Git stash
+
+Stash is a way to save your changes in a temporary location
+
+if you have done sime changes and havenot save or commit the changes and want to switch branches then you will not be able to 
+
+your unsaved changes will be lost so you can stash your changes temporary and switch to branches then come back and commit them
+
+
+git stash save "stash name"
+git stash list
+
+git stash apply
+
+git stash apply stash@{0}
+
+apply and remove the stash
+
+git stash drop
+
+apply to specific branch
+
+git stash apply stash{0} <branch-name>
+
+git stash clear
+
+
+Git Tag - like a sticky note
+
+git tag -a tagname -m "name"
+
+git tag <tag-name> <commit-hash>
+
+====================================
+
+git rebase (rewrites history)
+
+changes the base of the cammand and move a branch to a new starting point usually a different commit, by replaying the commits from the original base onto a new base.
+
+ensure you are on the branch you want to rebase
+
+git reflog - history of commits
+
+git reset --hard <commit-hash>
+
+or
+
+git reflog <commit-hash>
+git reset --hard HEAD@{1}
+
+
+upstream branch  -- default branch to push
+
+git push --set-upstream origin main
+
+or 
+
+git push -u origin main -- it set the upstream branch that is main
+
+git log --oneline
+
+

@@ -1,0 +1,34 @@
+free services repos
+
+documenso
+Cal.com
+POstHog
+Penpot
+Nocodb
+coolify
+supabase - posgre db
+n8n
+immich - photos
+Plausible - google analytics
+AppFlowy - notion
+Listmonk - Mailchimp
+
+============================
+
+Chonkie - crete chunk
+Marker - convert pdf to markdown + json
+Langfuse - monitoring
+qdrant - vector databse
+Ollama - local ai
+DSPy - prompt tuning
+Crawl4AI - crawling and extractions
+Outlines - 
+LiteLLM - oneformat many model
+Instructor - 
+vLLM - 
+Ragas- answer validation
+
+
+
+
+

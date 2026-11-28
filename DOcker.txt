@@ -1,0 +1,109 @@
+docker ps --all
+docker ps 
+docker ps --help
+docker images
+docker images ls
+docker run -it busybox
+docker version
+docker info
+systemctl start docker
+
+
+start
+uname
+docker run -it ubuntu
+uname
+ls
+
+docker container is created and it has an image with supported environment
+
+
+docker desktop
+
+container and image
+
+container is an isolated env to run the images
+
+
+container delete data is gone
+
+
+======================
+docker run --help
+docker run -it ubuntu
+
+imp commands
+
+image --help
+
+docker images
+docker image inspect alpine
+docker image rm image-name
+docker ps -a
+docker container --help
+docker container rm id
+docker image pull
+docker image prune (removes unused images)
+docker save
+docker tag (for cloud regisry)
+docker container ls
+docker container kill id
+
+killing is shutting down a container
+
+docker container rm id
+
+destroys the container
+
+every image has a default entry point
+
+========================
+
+custom images
+
+create docker file - configuration to create a docker image
+
+FROM ubuntu // base image 
+
+**install node on base image**
+RUN apt-get update
+RUN apt install -y curl 
+curl -sl cammand to install node on ubuntu (search internet)
+RUN ---
+RUN ---
+
+**copy file from source to the destination**
+
+COPY index.js /home/app/index.js
+     source    destination
+COPY package.json /home/app/package.json
+COPY package-lock.json /home/app/package-lock.json
+
+
+go to path setting working directory
+WORKDIR /home/app/
+RUN npm install
+
+
+** now build the image **
+run
+docker build -t name .
+
+
+ 
+docler image
+docker run -it name
+npm run dev/ or start to run the backend
+
+
+server is running but will not be accessible from outside bcoz it will be private so you will have to do port mapping
+
+DB_HOST=database-1.cd22o0asylbs.ap-south-1.rds.amazonaws.com DB_USER=admin DB_PASSWORD=admin123 DB_NAME=database-1
+
+docker run --rm -p 80:3000 -e DB_HOST="database-1.cd22o0asylbs.ap-south-1.rds.amazonaws.com" -e DB_USER="admin" -e DB_PASSWORD="admin123" -e DB_NAME="your-db-name" philippaul/node-mysql-app:02
+
+docker run --rm -p 80:3000 -e DB_HOST="database-1.cd22o0asylbs.ap-south-1.rds.amazonaws.com" -e DB_USER="admin" -e DB_PASSWORD="admin123" -d philippaul/node-mysql-app:02
+
+
+
+docker run --rm -d -p 80:3000 --name node-dynamo-app -e AWS_REGION=ap-south-1 -e AWS_ACCESS_KEY_ID=AKIA4SYAMRRHNYHEVDLF -e AWS_SECRET_ACCESS_KEY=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 philippaul/node-dynamodb-demo

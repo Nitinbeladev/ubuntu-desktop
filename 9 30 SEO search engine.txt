@@ -1,0 +1,99 @@
+
+
+9.30
+SEO - search engine optimization - it is a process to rank our website on top to generate more traffic
+
+whichever tool we search on is a search engine - it is a program that gives us the results according to our search
+
+keywords - whatever we type to search in a search engine is a keyword
+
+
+website - collection of webpages
+
+when we do seo we focus on raking one page for one keyword
+
+keyword
+1. short tailed keyword - 3 or less then 3 words
+2. long tailed keyword - more than 3 words
+
+how search engine shows results 
+
+A    B    C
+
+A    B    C   D
+
+========================================
+
+keyword
+
+Rich Snippet - format on how a result is showed in google
+
+title - 50-60 characters max + keyword 
+description - 150-160 characters max + keyword
+
+
+
+keyword - best dairy in dehradun
+
+t - Best Dairy in Dehradun | Pure Dairy 100% natural
+
+d - If you are looking for unadultrated dairy service the contact Pure Dairy as it is the best Dairy in Dehradun. Deliver service available 100% Natural
+
+
+artificial jewellery
+
+https://www.countingcharacters.com/
+
+
+AI - generative AI - 
+
+prompt - what you ask generative ai to do
+
+Chatgpt
+gemini
+perplexity
+notebooklm
+deepseek
+
+Title (59 characters):
+Best Dairy in Dehradun | Trusted Fresh Dairy Supplier
+
+Meta Description (158 characters):
+Visit the Best Dairy in Dehradun for fresh milk, paneer, curd, butter, ghee, and premium dairy products made with quality and care daily.
+
+word
+google docs
+
+
+keyword research -searching the best keyword according to the use
+
+keyword research tool - google keyword planner
+
+low competetion and moderate traffic keywords in the start
+
+
+Anjali - cooking / food - high protein low calorie breakfast
+Kashvi - Beauty product - organic retinol serum
+Jay - travelling - places near pauri
+
+write a title and description for my keyword "Best Dairy in Dehradun" according to SEO guidelines
+
+where title should be under 50-60 characters and description should be 150 to 160 characters including keyword
+
+give me different versions of it
+
+
+
+
+
+
+website 
+
+infinity free
+
+
+
+
+
+
+

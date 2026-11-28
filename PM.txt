@@ -1,0 +1,92 @@
+PM
+
+Digital Ads paid for specific reason
+Sales, leads, subscription
+calls, visit store, 
+
+
+metrics
+
+CPC - cost per click
+CPM - cost per 1000 impression
+      cost per mille
+CPA - cost per Acquisition (conversions) - sales, leads, calls - tracking (code) - derived cost
+
+CPL - cost per lead - lead generation
+
+CPI - cost per install
+CPV - cost per view
+
+other metrics
+
+cost per acquiring a client
+
+CAC - marketing cost/ no of clients
+
+ROAS -  return on ad spent
+
+revenue from the ad/ cost of ad * 100
+
+Understanding customer journey
+
+AIDA
+Awareness - cpm , cpv
+Interest - cpc
+Desire - cpl
+Action - add to cart, CPA, CPI
+
+
+Awareness -Display, Video
+Interest - Search Ads SERP on google, bing
+Desire - Retarget
+Action - Search ad, shopping
+
+=============
+
+Owned - blog, smm platform
+paid - google ads, meta ads
+earned - mentions, shares or reviews - quora, reddit, qna
+
+
+eg
+push notifications, influencers, retargeting
+
+SAAS - ai img generations e.g
+
+model - linkedin> email> contact> close
+
+drawbacks /observations - 
+1. One fix rule - shelf life 14 days avg - audience - fresh ideas
+
+2. Numbers could be varied- gAds = analytics - data is different
+3. A/B Testing - (unsure) targetting - gender, age, location; paid, comparisons, ad headlines, ad creatives
+
+4. be ethical
+
+=========
+Gads
+
+QS - quality score
+CTR - clicks/impressiona x 100 = %
+Ad releveance - ad copy - headlines, des
+landing page experience - ui/ux, form, talking, talking same
+
+expected Impact - extensions, reward
+
+Advertiser - Max bid - qs - ad rank (bid x quality)
+
+A        -30     - 5  -150
+B        - 25     - 7 - 175
+
+higher the ad rank higher the ad will show
+qs should be good then even the low cpc can give good results
+
+concept
+CPC  - 
+
+actual cpc is not equal to max CPC
+
+
+
+admin -> acc settings -> lead form -> check yes
+

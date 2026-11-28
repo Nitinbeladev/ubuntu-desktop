@@ -1,0 +1,11 @@
+React
+
+
+component lifecycle
+
+useeffect  - it is hook to handle the side efffects on component lifecycle (mount, update, unmount)
+Axios
+
+google lighhouse
+
+

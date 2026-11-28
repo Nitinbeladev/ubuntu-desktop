@@ -1,0 +1,124 @@
+**Docker installation
+
+1. Installing Docker on Ubuntu
+Step 1 — Uninstall old/conflicting versions
+Before installing, remove any old Docker packages that might conflict:
+
+for pkg in docker.io docker-doc docker-compose docker-compose-v2 podman-docker containerd runc; do
+  sudo apt-get remove -y $pkg
+done
+
+
+Step 2 — Update your package index
+
+sudo apt-get update
+
+
+Step 3 — Install prerequisite packages
+
+sudo apt-get install -y ca-certificates curl
+
+Step 4 — Add Docker's official GPG key
+
+sudo install -m 0755 -d /etc/apt/keyrings
+
+sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg \
+  -o /etc/apt/keyrings/docker.asc
+
+sudo chmod a+r /etc/apt/keyrings/docker.asc
+
+Step 5 — Add the Docker repository
+
+echo \
+  "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] \
+  https://download.docker.com/linux/ubuntu \
+  $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | \
+  sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+  
+  
+Step 6 — Update apt and install Docker Engine
+
+sudo apt-get update
+
+sudo apt-get install -y docker-ce docker-ce-cli containerd.io \
+  docker-buildx-plugin docker-compose-plugin
+  
+Step 7 — Verify Docker is running
+
+sudo systemctl status docker
+
+Step 8 — Test with a hello-world container
+
+sudo docker run hello-world
+
+Step 9 (Optional but recommended) — Run Docker without sudo
+By default Docker requires sudo. To avoid that every time:
+
+# Add your user to the docker group
+sudo usermod -aG docker $USER
+
+# Apply the group change (or log out and back in)
+newgrp docker
+
+
+Now test without sudo:
+
+docker run hello-world
+
+Step 10 (Optional) — Enable Docker to start on boot
+
+sudo systemctl enable docker
+sudo systemctl enable containerd
+
+Command                   What it does
+docker ps                 List running containers
+docker images             List downloaded images
+docker pull <image>       Download an image
+docker stop <id>          Stop a container
+docker rm <id>            Remove a container
+docker compose up         Start services from docker-compose.yml
+
+
+
+
+Docker Hub
+
+Login with the token:
+
+docker login -u your_dockerhub_username
+
+docker info | grep Username
+
+docker pull hello-world
+
+Or pull something more useful like:
+
+docker pull nginx
+docker pull ubuntu
+docker pull node:20
+
+Step 6 — Push your own image to Docker Hub
+If you want to upload your own image:
+
+# Tag your image with your username/repo-name
+docker tag my-local-image your_username/my-repo:latest
+
+# Push it
+docker push your_username/my-repo:latest
+
+docker logout
+
+============================
+
+
+hooks 
+
+variables cannot rerender a component
+
+props trigger rerenders
+state triggers rerenders
+
+state = it is an inbuilt object in react, if anything changes in state it triggers rerenders in a component
+
+
+

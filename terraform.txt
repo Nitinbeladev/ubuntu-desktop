@@ -1,0 +1,124 @@
+terraform
+
+install terraform
+
+open aws account
+
+root user/iam user
+
+access keys, secret access keys
+
+
+aws configure 
+give access key
+give secret access key
+default region - ap-south-1
+default format - json
+
+check
+aws s3 ls
+
+--------------------
+plugins for vs code
+hashicorp terraform
+hashicorp hcl
+--------------------
+
+
+terraform documentations
+
+search ec2
+
+scripts
+
+run the cammand
+
+terraform init
+
+terraform plan (dry run)
+
+terraform apply
+
+terraform destroy
+
+aws for terraform
+
+----------------
+terraform state file
+----------------
+terraform state records what have you created previously
+
+==============================
+main.tf
+	Providers
+    	- AWS - (EC2)
+    
+
+for multiple region
+
+provider "aws" {
+	alias = "us-east-1"  // any name
+	region = "us-east-1"
+	}
+provider "aws" {
+	alias = "us-east-2"  // any name
+	region = "us-east-2"
+	}
+
+resource "aws_instance" "example" {
+	ami = "ami-123asd"
+	instance_type = "t2.micro"
+	provider = "aws.us-east-1"
+	}
+
+
+resource "aws_instance" "example2" {
+	ami = "ami-123asd"
+	instance_type = "t2.micro"
+	provider = "aws.us-east-2"
+	}
+terraform providers page
+
+PROVIDERS: AWS, AZURE
+
+
+Variables
+1. input variable
+2. output variable
+
+e.g
+
+variable "instance_type" {
+description = "EC2 instance type"
+type = string
+default = "t2.micro"
+}
+
+variable "ami_id" {
+description = "EC2 AMI ID"
+type = string
+}
+
+
+e.g
+OUTPUT variablesS
+
+output "public_ip" {
+description = "public IP address of the ec2 instance"
+value = aws_instance.example_instance.public_ip
+}
+
+
+==============
+main.tf
+provider.tf
+input.tf
+output.tf
+terraform.tfvars - variables (key-value)
+
+
+conditional expressions in terraform
+
+condition ? true : false
+
+built in functions

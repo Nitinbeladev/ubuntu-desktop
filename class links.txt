@@ -1,0 +1,1045 @@
+links
+
+9.30
+
+3pm
+https://us02web.zoom.us/j/83970472734
+
+12.30
+https://us02web.zoom.us/j/88562440615
+
+4.30
+https://us02web.zoom.us/j/82058606961
+
+=============================
+
+
+video ad - video
+
+
+prakashit
+ishita
+
+
+product
+service
+
+Marketing - promotion
+
+
+
+1. website - SEO - search engine optimization
+			rank your website
+         onpage seo
+         offpage
+         technical
+         local seo
+         aeo
+         geo
+
+2. SMM - social media marketing - 
+			content strategy - 
+			content creation - self - canva, postermy wall, 
+					   AI - image, videos, text, documents etc
+					   Chatgpt, gemini, claude, perplexity , etc
+			content marketing - 	   
+
+  organic marketing takes time
+
+3. inorganic - paid marketing - SEM - search engine marketing 
+			meta ads - fb, insta, whtsapp, messenger, threads
+			google ads - google search, youtube, website and app, maps, playstore, discover
+
+==============================================================
+
+4. Wordpress - website building platform
+		wordpress + SEO
+		
+
+===============================
+Email marketing - 
+Whtsapp marketing - 
+Affiliate marketing - 
+
+
+==========================================
+
+
+SEO - search eng optimization - optimize our website acc to search engine so that it ranks on top
+
+SE - algorithm that gives results according to searches - google se, yahoo, bing, yandex, baidu
+
+what is a browser  - safari, chrome, edge, - it is a software/app that can run a se
+
+we optimize our website according to SE guidelines
+
+
+============================
+
+website - its your product/service representation over internet
+        - it is a collection of webpages
+
+
+we cannot rank a website
+we rank webpages
+
+
+==================================================================
+
+keyword - whatever you type in a search
+1. short tail - 3 or less then 3 words
+2. long tail - more then 3 words
+
+
+google keyword planner
+
+keyword research
+moderate traffic and low competetion
+
+==========================================================
+
+How SE works?
+
+
+A    B     C  
+
+A    B     C
+
+
+one keyword for one webpage
+
+=================================
+
+Rich Snippet 
+
+title - 50 - 60 char max + keyword
+Des - 150 - 160 char max +  keyword
+
+
+raw unfiltered honey
+
+t: Best Raw unfiltered Honey in Dehradun - HoneyBee
+
+d : If you are looking for the best Raw unfiltered honey in Dehradun at affordable prices the HoneyBee is the place for you. Order Now
+
+
+Ishita - fashion and lifestyle - trendy winter clothing
+Prakashit - automobiles - upcoming sports bikes in India
+Nandini - traveling - best hill stations near dehradun
+anmol - Digital marketing basics
+vishal - Dairy farming
+
+give me an SEO optimized title and descripiton for my keyword "Raw unfiltered Honey" 
+
+title should be under 50-60 character with exact keyword 
+description should be under 150-160 character with exact keyword 
+
+give me atleast 5 variation to choose from
+
+
+write an article with minimum 800 words on the keyword "Raw Unfiltered Honey" according to SEO guidelines
+
+Heading structure should be proper
+repeat the keyword 2-3% of the total words
+
+real estate
+
+magic bricks
+Dehradun
+
+
+
+
+
+
+
+content
+
+Raw unfiltered Honey
+
+Generative AI
+
+prompt
+
+1. objective 
+
+2. rules or guidelines
+
+3. output format
+
+
+word
+google docs
+
+
+
+
+website
+
+
+domain (website name) - phone number - unique for everyone - 1000rs
+hosting - recharge of you domain for services - 2000
+
+
+nitin.com
+
+
+
+infinity free 
+free domain
+free hosting
+	1. coding
+	2. cms - content management system
+		  - wordpress
+		  - wix
+		  - joomla
+		  - google sites
+
+
+
+
+give me some unique domain names for my website related to - organic honey and we deal mostly in uttarakhand
+
+
+
+
+
+
+himalaya-roam.site.je
+himalaya-roam.site.je/wp-admin
+
+
+pages - static - does not change much ofter
+blogs - dynamic - changes according to requirement
+
+
+
+
+bold fit
+
+content strategy - 
+			- competitor analysis
+			- 
+
+
+dehradun
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+===============================================
+
+
+onpage seo
+offpage seo
+technical seo
+local seo
+
+wordpress
+smm
+ads
+
+
+
+
+coding website
+
+1. meta tags for SEO - meta information about a page in HTML format
+2. schema markup - meta information about a page in coding format
+
+different for each page
+
+
+=================================================
+Retargeting and remarketing
+
+
+Email Marketing
+Whatsapp Marketing
+
+Data - emails and phone numbers
+
+sources
+1. website/app/ads - average to high quality
+2. Paid data - average to poor quality
+3. Data Scrapping - average to poor quality
+
+
+email marketing
+
+data scrapping
+
+b2b
+
+product - protein powder 
+gym - gym owners - email
+email exporter
+
+
+bulk email sender
+mailchimp
+
+
+
+
+
+
+
+
+plugins - app/softwares to add extra features in your website/wordpress
+
+1. create/manage/edit posts - classic editor
+2. seo - yoast SEO - 
+
+slug - page name
+
+
+
+
+
+
+
+
+Meta Ads - fb, insta, whtsapp, threads, messenger
+intent based
+
+google ads - google search, webites and app, google maps, youtube, playstore, discovery, gmail
+
+search based
+
+campaign - adset - ad
+campaign - adgroup - ad
+
+
+
+- Search - search engine
+- Display - inside websites and apps
+- video - youtube / website
+
+bidding strategy
+
+clicks    -  CPC - cost per click
+
+impression - CPM - cost per mille - cost per 1000 impression - 50
+
+15
+
+conversion - completion of one conversion action
+		conversion action - action on which you want to deduct money
+		
+call
+
+maximise conversion - 
+
+target CPA (cost per action) - 50
+
+
+keyword match types
+1. Broad match - digital marketing course in dehradun
+
+2. Phrase Match -  "digital marketing course in dehradun"
+
+3. Exact Match - [digital marketing course in dehradun]
+		
+		
+		
+
+
+
+======================================================
+
+Digital Marketing
+
+product - 
+Services - 
+
+promotion
+
+
+
+plagiarism - copied content   < 10%
+
+plagiarism checker tools
+plagiarism remover tool
+
+
+1. deliberately
+2. unintentionally
+
+
+======
+links
+	internal link - minimum 2
+	external link - minimum 2
+
+anchor text - text on which the link is applied
+avoid make links on same anchor text
+
+
+pexels
+pixabay
+
+
+keyword research
+Rich snippet
+	title
+	description
+content
+heading structure
+content length
+keyword density
+plagiarism
+links
+images - caption, alt text, feature image
+
+
+website - infifnity free - domain, hosting
+wordpress
+	plugins - classic editor, yoast seo
+	posts
+
+
+
+theme - astra 
+
+plugin - starter template
+        
+webpage editors
+		elementor
+		gutenberg
+		beaver
+		wordpress editor
+
+
+
+
+
+
+
+
+
+
+
+35 - lead/phone
+
+10 - 
+
+32000 x 10 = 320000
+
+320000
+144000
+
+176000
+
+==================
+
+ROAS  - return on ad spent
+
+
+
+100 - 100 - 0%
+100 - 150 - 50%
+100 - 200 - 100%
+
+
+176000
+144000
+
+32000 - ROAS - 300%
+
+
+============================
+1. image - graphic designer - 20k
+2. digital marketer - 40k
+3. developer - 50k
+
+110000
+144000
+
+254000
+176000
+
+
+ROI - return on investment -    +76k 
+
+
+
+
+
+30000 rs - product cost
+
+
+100 - cost 
+
+
+15 clicks/coversion x 50 rs = 500rs
+
+1 sale = 3000 x 1 = 3000rs  
+
+- profit = 2500rs
+
+
+off page SEO
+
+
+
+
+t - 50-60 + keyword   - 30 30 30
+des - 150- 160 + keyword - 90 90 
+
+
+worpress
+	plugins - yoast, classic editor, starter template, elementor
+	theme - astra 
+	post creation with yoast and classic editor
+
+
+
+elementor is used to edit, delete, create and manage, posts and pages
+
+
+prakashit - automobiles - best selling car in the world
+neha - photography - old picture restoration
+ishita - clothing - what is a thrift store
+nandini - travel - essential travel items
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+display ad - inside website and apps
+
+broad match    - digital marketing course in dehradun
+phrase match - "digital marketing course in dehradun"
+exact match - [digital marketing course in dehradun]
+
+
+
+
+
+
+SEO - search engine optimization - rank your website
+
+
+1. keywords - whatever you type in a search box
+	short tailed keyword - 3 or less then 3 words
+	long tail keyword - more then 3 words
+
+rich snippet - format in which google or any other SE shows results
+
+Title - 50 - 60 character max + keyword
+description - 150 - 160 character max + keyword
+
+k - handmade shoes in Dehradun
+
+T - Best Handmade shoes in Dehradun at affordable prices
+
+D - If you are search for the Best Handmade shoes in Dehradun with affordable prices and quality material with home delivery then contact Nitin Shoes.
+
+
+
+Generative AI - AI that generates answeres
+text, image, video, doc, audio
+
+Chatgpt, gemini, perplexity, claude, notebooklm, etc.
+
+prompt
+
+1. define objective
+
+2. rules and guidelines to complete the objective
+
+3. output format
+
+Handmade Shoes in Dehradun | Crafted with Care
+
+Discover handmade shoes in Dehradun crafted with quality materials, expert craftsmanship and stylish designs. Find your perfect pair today!
+
+
+pradeep - traveling - places to visit near haridwar
+mehak - medical mbbs - best MBBS colleges in India
+tamanna - traveling - family travel destination in Jammu
+
+
+
+create a title and description for my keyword "Handmade shoes in Dehradun" according to SEO guidelines
+
+title should be under 50 - 60 character including keyword
+description should be under 150- 160 character including keyword
+
+Give me atleast 5 variation
+
+content
+
+give me an article with minimum 800 words on the keyword "Handmade Shoes in Dehradun" according to SEO guidelines
+
+make sure to follow proper heading structure
+repeat the keyword 2-3% of the total content
+
+finder - ctrl + f
+
+wordpress
+
+
+
+
+offpage SEO - link building technique
+
+backlink/inbound links = links of your webpage on other website's webpages
+
+
+
+internal link
+external/outbound link
+inbound/backlink - 
+do follow links - links that counts as a banklink
+no follow links - links that not count as a banklink
+
+
+
+backlinking techniques
+
+social bookmarking                            - 2 daily 
+directory submission                          - 1 daily
+ads classifieds                               - 1 alternate days
+profile creation                              - 2 weekly
+image submission                              - 1 daily
+blog/article/guest posting                    - 2 weekly
+doc submission - txt, doc, pdfs, ppts         - 2 weekly
+forum posting (quora, reddit) - QNA Websites  - 2 weekly
+
+13 - 14 in a single day
+
+use VPN for more backlinks
+
+offpage seo is a grey hat seo technique
+
+
+how backlinks are counted
+
+new page - index
+
+------------------------
+bad backlinks
+spam - 5%
+
+3
+
+- 1 
+focus on good backlinks
+100 - 10    - 10%
+200 - 10    - 5%
+300 - 10    - 3%
+1000 - 15    - 0.2
+
+-2 check backlink sheet
+
+-3 google disavow tool
+
+txt file - bad backlinks
+
+moz
+
+
+
+
+1st and 2nd blog
+
+
+https://altbookmark.com/
+https://aweblist.org/
+
+
+medium.com
+https://dochub.com/
+
+
+
+DA -  domain authority - your website's authenticity / authority score on internet - 0-100
+PA - page authority - your page's authenticity / authority score on internet - 0-100
+Spam Score - negative score - 0%-100% - 
+
+https://mewe.com/
+https://vendor.clutch.co/
+
+
+
+https://FoldAds.com/
+
+32
+2
+
+social bookmarking
+da pa checker
+
+spam<5%
+
+
+
+website - 
+
+
+1. website - collection of webpages
+
+  website name - domain name - 1000rs
+  hosting - recharge - 2500rs
+
+platform - domain + hosting 
+
+infinity free 
+
+
+website name - 
+hosting + domain - infinity
+
+slow
+
+
+domain name + extension
+
+myntra.com
+
+website
+domain name -
+hosting -
+platform - 
+	 - coding - 
+	 - CMS (content management system)
+	 	wordpress
+	 	wix
+	 	joomla
+	 	google sites
+	 	
+
+
+
+
+
+https://beevana.gt.tc
+https://beevana.gt.tc/wp-admin/
+
+
+
+
+
+posts and pages
+
+pages - does not change frequently - static
+blogs - changes according to requirement - dynamic
+
+blogs/post - manage/edit/delete/create - 
+plugin - classic editor 
+       - yoast Seo
+
+
+
+slug - page
+
+https://us02web.zoom.us/j/81722923448
+
+
+
+custom conversion actions
+
+
+sales - 
+leads - 
+
+
+
+
+
+lead form submission - 180rs bid
+
+
+conversion
+120
+165
+110
+180
+110.23
+
+
+
+conversion value - 1
+1
+==========================================================
+
+conaversion action
+
+search
+video
+display
+
+
+============================
+
+
+
+Mahesh - 
+Anita - 
+Tamanna - 
+Mehak
+Pradeep
+
+
+Marketing  - 
+
+ product - physical form 
+ service - education, amazone, netflix
+
+
+
+1. traditional marketing 
+			posters, hoardings, pamphlets, 
+				- costly
+				- no data availability
+
+
+2. Digital Marketing 
+			websites, youtube, maps, social media, AI, 
+				
+				- cost effective
+				- data availability
+
+
+india - start ups - 
+
+WHY
+what?
+
+DM - doing marketing on digital platforms
+
+
+
+1. websites - myntra, amazon, flipkart  - SEO - Search engine optimization - rank your website
+                    onpage seo
+                    offpage seo
+                    technical seo
+                    local seo
+                    AEO
+                    GEO
+
+100 results - websites
+
+
+2. Social Media marketing - SMM
+			   content strategy - competitor analysis, gap analysis, calendar
+			   content creation - images, videos, documents, textual , audios
+			   				- self - canva
+			   				- AI - chatgpt, gemini, claude, perplexity, deepseek, notebooklm, flow, etc.
+			   content marketing - 
+			   
+3. quick results - paid marketing - ads - SEM - search engine marketing
+				    meta ads - fb, insta, whtsapp, messenger, threads 
+				    google ads - google search, youtube, gmail, playstore, google maps, website and application
+
+
+			   			  
+===================================
+wordpress - website building - no code 
+		wordpress + seo
+		
+
+==================================
+email marketing
+whtsapp marketing
+affiliate marketing - 
+
+
+
+SEO = search engine optimization - adjust your product according to search engine guidelines so that it ranks
+
+1. Search engine - a platform where you can search 
+			google, yahoo, bing, yandex, baidu
+
+2. browser  - software/app that can run a search engine
+			chrome, brave, firefox, uc browser, edge
+
+
+====================================================================
+
+website - what is a website ?
+		- it is a representation of your business online		
+		
+     website - collection of webpages
+
+
+we cannot rank a website
+we rank webpages
+
+
+
+====================================================
+
+how search engine works?
+
+keyword - whatever you type in a search engine
+
+
+
+A     B     C
+
+
+A     B     C
+
+
+we use different keywords for different web pages
+
+
+
+=========================================================
+
+
+Rich Snippet - a format in which the results are provided bu search engine for website
+
+Title - max 50 - 60 character + keyword
+Description - max 150 - 160 character + keyword
+
+
+k - uniforms for kids
+
+t - Uniforms for kids in Dehradun - Customized clothing
+D - If you are looking to customize uniforms for kids then Nitin Uniforms is the best uniforms for kids store in dehradun with free home delivery services.
+
+
+mahesh - best batsmen in India
+Anita - jwellery - hallmark jewellry
+pradeep - wedding - destination wedding in rishikesh
+Mehak - top 10 medical colleges in India
+sanju - travel places in Uttarakhand
+sachin - healthy eating habits 
+himani - travel packing list
+
+
+i want to create a title and description for my keyword "Uniforms for kids" according to seo guidelines
+
+title should be under 50-60 character including keyword
+description should be under 150-160 character including keyword
+
+give me atleast 5 variation
+
+
+
+page creation
+menu adjustment
+page design - elementor
+
+
+
+
+
+
+word, docs
+
+generative AI - chatgpt, gemini, perplexity, deepseek, claude,
+
+
+text, image, video, audio, doc, 
+
+prompt - 
+
+1. define objective
+2. rules and guidelines to complete the objective
+3. output
+
+
+
+keyword research 
+
+keyword planner
+
+moderate traffic and low competetion
+
+
+
+theme - astra
+plugin - starter template, elementor
+
+
+page creation
+menu 
+connect posts to blog page
+
+
+
+
+fb/insta
+
+youtube - video sharing platform
+
+
+
+eligibility criteria
+
+1 subscribers - 500   - one time
+2 watch hours - 3000h  - 365days
+3 shorts - 3M - 90 days
+
+jan
+
+oct 3000h
+
+1jan - april 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

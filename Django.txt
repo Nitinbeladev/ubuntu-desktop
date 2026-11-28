@@ -1,0 +1,91 @@
+Django
+install uv package manager
+uv venv
+Source .venv/bin/activate
+
+uv pip install Django
+
+django-admin startproject projectname -- for the first time
+
+cd projectname
+
+python manage.py runserver (portnumber) optional
+
+
+grpc - more oriented for microservices communication
+
+======================
+
+django structure
+
+user
+request
+Django
+url resolver
+urls.py (can got to another urls.py)
+views.py
+model.py
+DB
+
+
+====================
+
+views.py 
+
+from django.http import httpResponse
+
+def home(request):
+return httpResponse("server running")
+
+def about(request):
+return httpResponse("about")
+
+
+go to urls.py
+from . import views
+
+add path
+path("", views.home, name = "home")
+path("about/", views.home, name = "about")
+
+
+cd projectname
+python manage.py runserver
+
+
+**templates**
+create templates folder in root folder
+create a static folder also
+
+insite templates
+create index.html file
+
+go to views.py
+from django.shortcuts import render
+
+
+def home(request):
+return render(request, "index.html")
+
+you will get error
+
+go to settings.py
+go to
+TEMPLATES:
+	"DIRS" : ["templates"]
+	
+make style.css inside static folder
+
+css- 
+link tag
+href = "{% static "style.css" %}"
+
+on top of index.html file 
+
+{% load static %}
+
+go to settings.py
+import os
+
+find STATIC_URL = "static/"
+STATICFILES_DIRS = [os.path.join(BASE_DIR, "static")]
